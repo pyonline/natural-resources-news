@@ -6,357 +6,427 @@
     <atom:link href="https://pyonline.github.io/natural-resources-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>自然资源部及各省自然资源主管部门门户网站公开新闻聚合（每日自动更新，已去重）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue 22 Dec 2026 00:00:00 +0800</lastBuildDate>
-    <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+    <lastBuildDate>Wed 23 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <pubDate>Wed 23 Dec 2026 00:00:00 +0800</pubDate>
     <generator>natural-resources-news skill</generator>
     <item>
-      <title>自然资源部党组召开会议 传达学习习近平总...</title>
-      <link>https://www.mnr.gov.cn/dt/ywbb/202612/t20261222_2947657.html</link>
-      <guid isPermaLink="true">https://www.mnr.gov.cn/dt/ywbb/202612/t20261222_2947657.html</guid>
+      <title>鹿邑县多部门联合开展打击非法猎捕交易野生动物专项行动</title>
+      <link>http://dnr.henan.gov.cn/2026/12-23/3461834.html</link>
+      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-23/3461834.html</guid>
+      <pubDate>Wed 23 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省自然资源厅</description>
+    </item>
+    <item>
+      <title>· 省储备中心组织人员参加省本级医保业务专题培训班</title>
+      <link>https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/23/6bc42018ea14424ca410bcd9d13d6a9f.shtml</link>
+      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/23/6bc42018ea14424ca410bcd9d13d6a9f.shtml</guid>
+      <pubDate>Wed 23 Dec 2026 00:00:00 +0800</pubDate>
+      <description>四川省自然资源厅</description>
+    </item>
+    <item>
+      <title>关于2025年度贵州省地质灾害防治群测群防员评优活动拟表扬对象的公示</title>
+      <link>https://zrzy.guizhou.gov.cn/wzgb/xwzx/tzgg/202612/t20261223_91229998.html</link>
+      <guid isPermaLink="true">https://zrzy.guizhou.gov.cn/wzgb/xwzx/tzgg/202612/t20261223_91229998.html</guid>
+      <pubDate>Wed 23 Dec 2026 00:00:00 +0800</pubDate>
+      <description>贵州省自然资源厅</description>
+    </item>
+    <item>
+      <title>“深远海”“新质生产力”“陆海统筹”，...</title>
+      <link>https://www.mnr.gov.cn/dt/ywbb/202612/t20261222_2947661.html</link>
+      <guid isPermaLink="true">https://www.mnr.gov.cn/dt/ywbb/202612/t20261222_2947661.html</guid>
       <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>自然资源部</description>
     </item>
     <item>
-      <title>· 一扇窗里的晋中速度 12-22</title>
-      <link>https://zrzyt.shanxi.gov.cn/xw/chnl89/chnl373/202612/t20261222_10313108.shtml</link>
-      <guid isPermaLink="true">https://zrzyt.shanxi.gov.cn/xw/chnl89/chnl373/202612/t20261222_10313108.shtml</guid>
+      <title>自然资源部关于公开征求《测绘地理信息质量管理办法（征求意见稿）》意见的公告 12-22</title>
+      <link>https://www.mnr.gov.cn/gk/tzgg/202612/t20261222_2947670.html</link>
+      <guid isPermaLink="true">https://www.mnr.gov.cn/gk/tzgg/202612/t20261222_2947670.html</guid>
       <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
-      <description>山西省自然资源厅</description>
-    </item>
-    <item>
-      <title>总书记的人民情怀 | “以高品质生态环境支撑高质量发展”</title>
-      <link>https://zrzy.nmg.gov.cn/xwdt/ttxw/202612/t20261222_2993532.html</link>
-      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/xwdt/ttxw/202612/t20261222_2993532.html</guid>
-      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
-      <description>内蒙古自治区自然资源厅</description>
-    </item>
-    <item>
-      <title>平顶山市局举办规划业务培训会</title>
-      <link>http://dnr.henan.gov.cn/2026/12-22/3461405.html</link>
-      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-22/3461405.html</guid>
-      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
-      <description>河南省自然资源厅</description>
-    </item>
-    <item>
-      <title>边开采 边修复 我省探索矿业弹性供地机制</title>
-      <link>http://dnr.henan.gov.cn/2026/12-22/3461406.html</link>
-      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-22/3461406.html</guid>
-      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
-      <description>河南省自然资源厅</description>
-    </item>
-    <item>
-      <title>九龙坡区不动产权证书/证明遗失（灭失）声明 编号：20261222105JLPYS001</title>
-      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16807533.html</link>
-      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16807533.html</guid>
-      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
-      <description>重庆市规划和自然资源局</description>
-    </item>
-    <item>
-      <title>南岸区不动产权证书/登记证明作废公告编号：20261222103CSQZF001</title>
-      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16807529.html</link>
-      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16807529.html</guid>
-      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
-      <description>重庆市规划和自然资源局</description>
-    </item>
-    <item>
-      <title>​继承（受遗赠）不动产登记公告 编号：20261221101DXGJC004</title>
-      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16807522.html</link>
-      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16807522.html</guid>
-      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
-      <description>重庆市规划和自然资源局</description>
-    </item>
-    <item>
-      <title>​继承（受遗赠）不动产登记公告 编号：20261221101DXGJC002</title>
-      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16807509.html</link>
-      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16807509.html</guid>
-      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
-      <description>重庆市规划和自然资源局</description>
-    </item>
-    <item>
-      <title>​继承（受遗赠）不动产登记公告 编号：20261221101DXGJC001</title>
-      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16807497.html</link>
-      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16807497.html</guid>
-      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
-      <description>重庆市规划和自然资源局</description>
-    </item>
-    <item>
-      <title>不动产权证书/登记证明作废公告编号：20261222101DXGZF001</title>
-      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16807475.html</link>
-      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16807475.html</guid>
-      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
-      <description>重庆市规划和自然资源局</description>
-    </item>
-    <item>
-      <title>· 省自然资源资料馆赴自然资源集团数科公司开展专题调研</title>
-      <link>https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/22/5edc2d16744f489da80d3955a3c3b64e.shtml</link>
-      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/22/5edc2d16744f489da80d3955a3c3b64e.shtml</guid>
-      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
-      <description>四川省自然资源厅</description>
-    </item>
-    <item>
-      <title>· 眉山市多措并举强化建设用地报件规划符合性</title>
-      <link>https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/22/9aaba03edb3e4eb1b8a822390f95b114.shtml</link>
-      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/22/9aaba03edb3e4eb1b8a822390f95b114.shtml</guid>
-      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
-      <description>四川省自然资源厅</description>
-    </item>
-    <item>
-      <title>“一部两局”2026年秋季青年干部培训班和...</title>
-      <link>https://www.mnr.gov.cn/dt/ywbb/202612/t20261221_2947632.html</link>
-      <guid isPermaLink="true">https://www.mnr.gov.cn/dt/ywbb/202612/t20261221_2947632.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
       <description>自然资源部</description>
     </item>
     <item>
-      <title>市规划自然资源委门头沟分局雪后开展樱桃泉抽水蓄能电站勘探平洞工程专项检查</title>
-      <link>https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/gzdt/mtg/202612/t20261221_5006686.html</link>
-      <guid isPermaLink="true">https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/gzdt/mtg/202612/t20261221_5006686.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>市地勘院到市地调所调研业务工作</title>
+      <link>https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/gzdt/sj/202612/t20261222_5009920.html</link>
+      <guid isPermaLink="true">https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/gzdt/sj/202612/t20261222_5009920.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>北京市规划和自然资源委员会</description>
     </item>
     <item>
-      <title>北京市规划和自然资源委员会关于加强城乡规划编制乙级单位管理的通知</title>
-      <link>https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/tzgg/sj/202612/t20261221_5007730.html</link>
-      <guid isPermaLink="true">https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/tzgg/sj/202612/t20261221_5007730.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>市地勘院开展2026年度公益性地质项目考核</title>
+      <link>https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/gzdt/sj/202612/t20261222_5009916.html</link>
+      <guid isPermaLink="true">https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/gzdt/sj/202612/t20261222_5009916.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>北京市规划和自然资源委员会</description>
     </item>
     <item>
-      <title>关于怀柔科学城算力服务中心建设项目方案公示反馈意见... 日期： 2026-12-21 公示期：</title>
-      <link>https://ghzrzyw.beijing.gov.cn/chengxiangguihua/ghlgg/hr_ghlgg/202612/t20261221_5007867.html</link>
-      <guid isPermaLink="true">https://ghzrzyw.beijing.gov.cn/chengxiangguihua/ghlgg/hr_ghlgg/202612/t20261221_5007867.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>北京市规划和自然资源委员会</description>
-    </item>
-    <item>
-      <title>关于怀柔区渤海消防救援站项目方案公示反馈意见采信情... 日期： 2026-12-21 公示期：</title>
-      <link>https://ghzrzyw.beijing.gov.cn/chengxiangguihua/ghlgg/hr_ghlgg/202612/t20261221_5007835.html</link>
-      <guid isPermaLink="true">https://ghzrzyw.beijing.gov.cn/chengxiangguihua/ghlgg/hr_ghlgg/202612/t20261221_5007835.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>北京市规划和自然资源委员会</description>
-    </item>
-    <item>
-      <title>关于海淀区中鼎大厦城市更新项目方案公示反馈意见采信... 日期： 2026-12-21 公示期：</title>
-      <link>https://ghzrzyw.beijing.gov.cn/chengxiangguihua/ghlgg/hd_ghlgg/202612/t20261221_5006610.html</link>
-      <guid isPermaLink="true">https://ghzrzyw.beijing.gov.cn/chengxiangguihua/ghlgg/hd_ghlgg/202612/t20261221_5006610.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>北京市规划和自然资源委员会</description>
-    </item>
-    <item>
-      <title>关于国铁集团明光村职工住宅项目方案公示反馈意见采信... 日期： 2026-12-21 公示期：</title>
-      <link>https://ghzrzyw.beijing.gov.cn/chengxiangguihua/ghlgg/hd_ghlgg/202612/t20261221_5006601.html</link>
-      <guid isPermaLink="true">https://ghzrzyw.beijing.gov.cn/chengxiangguihua/ghlgg/hd_ghlgg/202612/t20261221_5006601.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>北京市规划和自然资源委员会</description>
-    </item>
-    <item>
-      <title>关于北京市海淀区四季青镇西郊机场周边及沿线（西冉、... 日期： 2026-12-21 公示期：</title>
-      <link>https://ghzrzyw.beijing.gov.cn/chengxiangguihua/ghlgg/hd_ghlgg/202612/t20261221_5006598.html</link>
-      <guid isPermaLink="true">https://ghzrzyw.beijing.gov.cn/chengxiangguihua/ghlgg/hd_ghlgg/202612/t20261221_5006598.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>北京市规划和自然资源委员会</description>
-    </item>
-    <item>
-      <title>全省地图内容技术审查人员培训班举办</title>
-      <link>https://zrzyt.shanxi.gov.cn/xw/chnl88/202612/t20261221_10312545.shtml</link>
-      <guid isPermaLink="true">https://zrzyt.shanxi.gov.cn/xw/chnl88/202612/t20261221_10312545.shtml</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>以全域土地整治绘就生态新景</title>
+      <link>https://zrzyt.shanxi.gov.cn/xw/chnl399/202612/t20261222_10313727.shtml</link>
+      <guid isPermaLink="true">https://zrzyt.shanxi.gov.cn/xw/chnl399/202612/t20261222_10313727.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>山西省自然资源厅</description>
     </item>
     <item>
-      <title>大国元首外交，跨山越海再谱新篇</title>
-      <link>https://zrzy.nmg.gov.cn/xwdt/ywfb/202612/t20261221_2992875.html</link>
-      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/xwdt/ywfb/202612/t20261221_2992875.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>山西省地质科技成果展厅开馆</title>
+      <link>https://zrzyt.shanxi.gov.cn/xw/chnl399/202612/t20261222_10313726.shtml</link>
+      <guid isPermaLink="true">https://zrzyt.shanxi.gov.cn/xw/chnl399/202612/t20261222_10313726.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>山西省自然资源厅</description>
+    </item>
+    <item>
+      <title>全文｜《生产安全事故隐患排查治理条例》</title>
+      <link>https://zrzy.nmg.gov.cn/xwdt/ywfb/202612/t20261222_2993998.html</link>
+      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/xwdt/ywfb/202612/t20261222_2993998.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>内蒙古自治区自然资源厅</description>
     </item>
     <item>
-      <title>《学习时报》头版头条刊发内蒙古自治区党委...</title>
-      <link>https://zrzy.nmg.gov.cn/xwdt/zzqyw/202612/t20261221_2993222.html</link>
-      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/xwdt/zzqyw/202612/t20261221_2993222.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>司法部、应急管理部负责人就《生产安全事故...</title>
+      <link>https://zrzy.nmg.gov.cn/xwdt/ywfb/202612/t20261222_2993997.html</link>
+      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/xwdt/ywfb/202612/t20261222_2993997.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>内蒙古自治区自然资源厅</description>
     </item>
     <item>
-      <title>内蒙古4项重要经济指标持续增长</title>
-      <link>https://zrzy.nmg.gov.cn/xwdt/zzqyw/202612/t20261221_2992873.html</link>
-      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/xwdt/zzqyw/202612/t20261221_2992873.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>全区先进制造业大会召开</title>
+      <link>https://zrzy.nmg.gov.cn/xwdt/zzqyw/202612/t20261222_2993946.html</link>
+      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/xwdt/zzqyw/202612/t20261222_2993946.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>内蒙古自治区自然资源厅</description>
     </item>
     <item>
-      <title>内蒙古自治区自然资源厅印发《关于进一步优化建设...</title>
-      <link>https://zrzy.nmg.gov.cn/xwdt/zxdt/202612/t20261221_2993465.html</link>
-      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/xwdt/zxdt/202612/t20261221_2993465.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>以市场聚动能 以质量强根基 以监管护公平—...</title>
+      <link>https://zrzy.nmg.gov.cn/xwdt/zzqyw/202612/t20261222_2993554.html</link>
+      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/xwdt/zzqyw/202612/t20261222_2993554.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>内蒙古自治区自然资源厅</description>
     </item>
     <item>
-      <title>内蒙古自治区自然资源厅关于召开拟撤销兴和县王掌沟铁矿采矿...</title>
-      <link>https://zrzy.nmg.gov.cn/zwgk/tztg/202612/t20261221_2993252.html</link>
-      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/zwgk/tztg/202612/t20261221_2993252.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>持续夯实资源保障根基 内蒙古今年矿业权市场化出让收益390亿元</title>
+      <link>https://zrzy.nmg.gov.cn/xwdt/rdgz/202612/t20261222_2993531.html</link>
+      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/xwdt/rdgz/202612/t20261222_2993531.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>内蒙古自治区自然资源厅</description>
     </item>
     <item>
-      <title>《内蒙古固阳县兴顺西乡汗海子铁矿开采方案》评审结果的公示</title>
-      <link>https://zrzy.nmg.gov.cn/zwgk/gsgg/qtgsgg/202612/t20261221_2993422.html</link>
-      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/zwgk/gsgg/qtgsgg/202612/t20261221_2993422.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>关于内蒙古众鑫安国土技术有限公司等5家单位测绘资质延续换证的公示</title>
+      <link>https://zrzy.nmg.gov.cn/zwgk/gsgg/qtgsgg/202612/t20261222_2993869.html</link>
+      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/zwgk/gsgg/qtgsgg/202612/t20261222_2993869.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>内蒙古自治区自然资源厅</description>
     </item>
     <item>
-      <title>内蒙古自治区自然资源厅关于进一步优化建设项目压覆矿产资源有关事宜的通知</title>
-      <link>https://zrzy.nmg.gov.cn/zfxxgkzl/fdzdgknr/xzgfwj/202612/t20261221_2993411.html</link>
-      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/zfxxgkzl/fdzdgknr/xzgfwj/202612/t20261221_2993411.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>内蒙古自治区自然资源厅</description>
-    </item>
-    <item>
-      <title>文字解读：《内蒙古自治区自然资源厅关于进一步优化建设项目压覆矿产资...</title>
-      <link>https://zrzy.nmg.gov.cn/zfxxgkzl/fdzdgknr/zcjd2021/202612/t20261221_2993416.html</link>
-      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/zfxxgkzl/fdzdgknr/zcjd2021/202612/t20261221_2993416.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>内蒙古自治区自然资源厅</description>
-    </item>
-    <item>
-      <title>吉林省自然资源厅关于《吉林省金龙经贸有限公司安图县四岔子铁矿矿区生态修复方案》等2个方案审查结果的公告</title>
-      <link>https://zrzy.jl.gov.cn/zwgk/tzgg/202612/t20261221_9767891.html</link>
-      <guid isPermaLink="true">https://zrzy.jl.gov.cn/zwgk/tzgg/202612/t20261221_9767891.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>吉林省自然资源厅关于纳入省级绿色矿山名录库矿山名单的公告</title>
+      <link>https://zrzy.jl.gov.cn/zwgk/tzgg/202612/t20261222_9768568.html</link>
+      <guid isPermaLink="true">https://zrzy.jl.gov.cn/zwgk/tzgg/202612/t20261222_9768568.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>吉林省自然资源厅</description>
     </item>
     <item>
-      <title>省厅召开科技创新平台建设推进…</title>
-      <link>http://zrzy.jiangsu.gov.cn/xwzx/tpxw/2026/12/21094212717579.html</link>
-      <guid isPermaLink="true">http://zrzy.jiangsu.gov.cn/xwzx/tpxw/2026/12/21094212717579.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>关于2026年新一轮找矿突破战略行动劳动竞赛拟推荐先进班组和先进个人的公示</title>
+      <link>https://zrzy.jl.gov.cn/zwgk/tzgg/202612/t20261222_9768193.html</link>
+      <guid isPermaLink="true">https://zrzy.jl.gov.cn/zwgk/tzgg/202612/t20261222_9768193.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>吉林省自然资源厅</description>
+    </item>
+    <item>
+      <title>法治护航向海图强 江苏沿海三市实现海洋经…</title>
+      <link>http://zrzy.jiangsu.gov.cn/xwzx/xwbb/2026/12/22110610515778.html</link>
+      <guid isPermaLink="true">http://zrzy.jiangsu.gov.cn/xwzx/xwbb/2026/12/22110610515778.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>江苏省自然资源厅</description>
     </item>
     <item>
-      <title>省厅召开科技创新平台建设推进座谈会</title>
-      <link>http://zrzy.jiangsu.gov.cn/xwzx/xwbb/2026/12/21093016396934.html</link>
-      <guid isPermaLink="true">http://zrzy.jiangsu.gov.cn/xwzx/xwbb/2026/12/21093016396934.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>“一部两局”2026年秋季青年干部培训班和处…</title>
+      <link>http://zrzy.jiangsu.gov.cn/xwzx/sbyq/2026/12/22154913174208.html</link>
+      <guid isPermaLink="true">http://zrzy.jiangsu.gov.cn/xwzx/sbyq/2026/12/22154913174208.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>江苏省自然资源厅</description>
     </item>
     <item>
-      <title>镇江市局出台临时改变房屋用途实施细则</title>
-      <link>http://zrzy.jiangsu.gov.cn/xwzx/xxjl/2026/12/21093751339256.html</link>
-      <guid isPermaLink="true">http://zrzy.jiangsu.gov.cn/xwzx/xxjl/2026/12/21093751339256.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>张家港市探索“立体节地”模式提升老旧厂区…</title>
+      <link>http://zrzy.jiangsu.gov.cn/xwzx/xxjl/2026/12/22110904144621.html</link>
+      <guid isPermaLink="true">http://zrzy.jiangsu.gov.cn/xwzx/xxjl/2026/12/22110904144621.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>江苏省自然资源厅</description>
     </item>
     <item>
-      <title>山东省自然资源厅 山东省人力资源和社会...</title>
-      <link>http://dnr.shandong.gov.cn/zwgk_324/xxgkml/ywdt/tzgg_29303/202612/t20261221_5057929.html</link>
-      <guid isPermaLink="true">http://dnr.shandong.gov.cn/zwgk_324/xxgkml/ywdt/tzgg_29303/202612/t20261221_5057929.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>山东省自然资源厅</description>
+      <title>河南省自然资源厅关于2026年全省测绘地理信息“双随机、 一...</title>
+      <link>http://dnr.henan.gov.cn/2026/12-22/3461620.html</link>
+      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-22/3461620.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省自然资源厅</description>
     </item>
     <item>
-      <title>雪前雪后动态监测 汉川运用“天空地网”赋能隐患排查</title>
-      <link>http://zrzyt.hubei.gov.cn/bmdt/sxdt/202612/t20261221_6151111.shtml</link>
-      <guid isPermaLink="true">http://zrzyt.hubei.gov.cn/bmdt/sxdt/202612/t20261221_6151111.shtml</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>关于鲁山县兴鲁土地管理有限公司申请测绘资质主...</title>
+      <link>http://dnr.henan.gov.cn/2026/12-22/3461696.html</link>
+      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-22/3461696.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省自然资源厅</description>
+    </item>
+    <item>
+      <title>关于郑州大河测绘服务有限公司测绘资质延续申请...</title>
+      <link>http://dnr.henan.gov.cn/2026/12-22/3461694.html</link>
+      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-22/3461694.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省自然资源厅</description>
+    </item>
+    <item>
+      <title>关于原上科技(河南)有限公司申请测绘资质主要...</title>
+      <link>http://dnr.henan.gov.cn/2026/12-22/3461692.html</link>
+      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-22/3461692.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省自然资源厅</description>
+    </item>
+    <item>
+      <title>关于新蔡县鸿鹏测绘有限公司测绘资质延续申请主...</title>
+      <link>http://dnr.henan.gov.cn/2026/12-22/3461691.html</link>
+      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-22/3461691.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省自然资源厅</description>
+    </item>
+    <item>
+      <title>关于浚县可达测绘服务有限公司测绘资质延续申请...</title>
+      <link>http://dnr.henan.gov.cn/2026/12-22/3461690.html</link>
+      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-22/3461690.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省自然资源厅</description>
+    </item>
+    <item>
+      <title>关于河南省现代农业规划设计研究院有限公司申请...</title>
+      <link>http://dnr.henan.gov.cn/2026/12-22/3461689.html</link>
+      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-22/3461689.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省自然资源厅</description>
+    </item>
+    <item>
+      <title>关于河南省现代农业大数据产业技术研究院有限公...</title>
+      <link>http://dnr.henan.gov.cn/2026/12-22/3461685.html</link>
+      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-22/3461685.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省自然资源厅</description>
+    </item>
+    <item>
+      <title>河南省自然资源厅关于进一步规范建设项目压覆矿...</title>
+      <link>http://dnr.henan.gov.cn/2026/12-22/3461716.html</link>
+      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-22/3461716.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省自然资源厅</description>
+    </item>
+    <item>
+      <title>中国地震局地震研究所测绘资质证书延续申请主要信息公开表</title>
+      <link>http://zrzyt.hubei.gov.cn/fbjd/zhengce/qtzdgkwj/202612/t20261222_6151553.shtml</link>
+      <guid isPermaLink="true">http://zrzyt.hubei.gov.cn/fbjd/zhengce/qtzdgkwj/202612/t20261222_6151553.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>湖北省自然资源厅</description>
     </item>
     <item>
-      <title>“五个第一时间”基层在实践：利川市打造“天空地网+AI”全链条监管体系</title>
-      <link>http://zrzyt.hubei.gov.cn/bmdt/sxdt/202612/t20261221_6151106.shtml</link>
-      <guid isPermaLink="true">http://zrzyt.hubei.gov.cn/bmdt/sxdt/202612/t20261221_6151106.shtml</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>湖北省自然资源厅关于城乡规划编制单位乙级资质风险提示的公告（2026年度第二批）</title>
+      <link>http://zrzyt.hubei.gov.cn/fbjd/zhengce/qtzdgkwj/202612/t20261222_6151551.shtml</link>
+      <guid isPermaLink="true">http://zrzyt.hubei.gov.cn/fbjd/zhengce/qtzdgkwj/202612/t20261222_6151551.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>湖北省自然资源厅</description>
     </item>
     <item>
-      <title>湖南省自然资源厅关于湖湘地理文创设计大赛评选结果的通告</title>
-      <link>https://zrzyt.hunan.gov.cn/zrzyt/xxgk/tzgg/202612/t20261221_34131809.html</link>
-      <guid isPermaLink="true">https://zrzyt.hunan.gov.cn/zrzyt/xxgk/tzgg/202612/t20261221_34131809.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>湖北省测绘资质审批拟批准结果公示2026047号</title>
+      <link>http://zrzyt.hubei.gov.cn/fbjd/zhengce/qtzdgkwj/202612/t20261222_6151549.shtml</link>
+      <guid isPermaLink="true">http://zrzyt.hubei.gov.cn/fbjd/zhengce/qtzdgkwj/202612/t20261222_6151549.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>湖北省自然资源厅</description>
+    </item>
+    <item>
+      <title>中国电力工程顾问集团中南电力设计院有限公司申请测绘资质主要信息公开表</title>
+      <link>http://zrzyt.hubei.gov.cn/fbjd/zhengce/qtzdgkwj/202612/t20261222_6151546.shtml</link>
+      <guid isPermaLink="true">http://zrzyt.hubei.gov.cn/fbjd/zhengce/qtzdgkwj/202612/t20261222_6151546.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>湖北省自然资源厅</description>
+    </item>
+    <item>
+      <title>省自然资源厅 省林业局关于印发《湖北省自然资源调查监测成果管理办法（试行）》的通知</title>
+      <link>http://zrzyt.hubei.gov.cn/fbjd/zhengce/gfwj/xxyxgfxwj/202612/t20261222_6151704.shtml</link>
+      <guid isPermaLink="true">http://zrzyt.hubei.gov.cn/fbjd/zhengce/gfwj/xxyxgfxwj/202612/t20261222_6151704.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>湖北省自然资源厅</description>
+    </item>
+    <item>
+      <title>《湖北省自然资源调查监测成果管理办法（试行）》政策解读</title>
+      <link>http://zrzyt.hubei.gov.cn/fbjd/zhengce/zcjd/202612/t20261222_6151648.shtml</link>
+      <guid isPermaLink="true">http://zrzyt.hubei.gov.cn/fbjd/zhengce/zcjd/202612/t20261222_6151648.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>湖北省自然资源厅</description>
+    </item>
+    <item>
+      <title>关于《湖南省建设项目用地预审与选址管理办法》个别政策条款的进一步解读</title>
+      <link>https://zrzyt.hunan.gov.cn/zrzyt/xxgk/gzdt/zhxw_1/202612/t20261222_34132398.html</link>
+      <guid isPermaLink="true">https://zrzyt.hunan.gov.cn/zrzyt/xxgk/gzdt/zhxw_1/202612/t20261222_34132398.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>湖南省自然资源厅</description>
     </item>
     <item>
-      <title>2026年第四季度中心城区城市地价动态监测结果</title>
-      <link>https://ghzrzyj.cq.gov.cn/zwxx_186/tzgg/202612/t20261221_16804315.html</link>
-      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwxx_186/tzgg/202612/t20261221_16804315.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>喜报！省厅3项党建课题斩获全省机关党建理论研究一、二、三等奖</title>
+      <link>https://zrzyt.hunan.gov.cn/zrzyt/xxgk/gzdt/zhxw_1/202612/t20261222_34132393.html</link>
+      <guid isPermaLink="true">https://zrzyt.hunan.gov.cn/zrzyt/xxgk/gzdt/zhxw_1/202612/t20261222_34132393.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>湖南省自然资源厅</description>
+    </item>
+    <item>
+      <title>中国国土勘测规划院赴省国土资源规划院调研交流</title>
+      <link>https://zrzyt.hunan.gov.cn/zrzyt/xxgk/gzdt/gzxx_1/202612/t20261222_34132856.html</link>
+      <guid isPermaLink="true">https://zrzyt.hunan.gov.cn/zrzyt/xxgk/gzdt/gzxx_1/202612/t20261222_34132856.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>湖南省自然资源厅</description>
+    </item>
+    <item>
+      <title>株洲：“登记+公证”联动 破解农村宅基地继承登记难题</title>
+      <link>https://zrzyt.hunan.gov.cn/zrzyt/xxgk/gzdt/sxxx/202612/t20261222_34132861.html</link>
+      <guid isPermaLink="true">https://zrzyt.hunan.gov.cn/zrzyt/xxgk/gzdt/sxxx/202612/t20261222_34132861.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>湖南省自然资源厅</description>
+    </item>
+    <item>
+      <title>永州：宁远287个“铁塔哨兵”织密全域监测网</title>
+      <link>https://zrzyt.hunan.gov.cn/zrzyt/xxgk/gzdt/sxxx/202612/t20261222_34132859.html</link>
+      <guid isPermaLink="true">https://zrzyt.hunan.gov.cn/zrzyt/xxgk/gzdt/sxxx/202612/t20261222_34132859.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>湖南省自然资源厅</description>
+    </item>
+    <item>
+      <title>株洲：市局赴醴陵市调研自然资源重点工作</title>
+      <link>https://zrzyt.hunan.gov.cn/zrzyt/xxgk/gzdt/sxxx/202612/t20261222_34132857.html</link>
+      <guid isPermaLink="true">https://zrzyt.hunan.gov.cn/zrzyt/xxgk/gzdt/sxxx/202612/t20261222_34132857.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>湖南省自然资源厅</description>
+    </item>
+    <item>
+      <title>澄迈县自然资源和规划局补充耕地指标指标购买公告</title>
+      <link>https://lr.hainan.gov.cn/xxgk_317/0200/0202/202612/t20261222_4200152.html</link>
+      <guid isPermaLink="true">https://lr.hainan.gov.cn/xxgk_317/0200/0202/202612/t20261222_4200152.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>海南省自然资源和规划厅</description>
+    </item>
+    <item>
+      <title>两江新区不动产权证书/登记证明遗失（灭失）声明 编号：202612220470XTYS013</title>
+      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16817071.html</link>
+      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16817071.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>重庆市规划和自然资源局</description>
     </item>
     <item>
-      <title>凯洋·富润园项目建筑工程设计方案修改公示</title>
-      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/jsxmpqgs/202612/t20261221_16801513.html</link>
-      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/jsxmpqgs/202612/t20261221_16801513.html</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>两江新区不动产权证书/登记证明遗失（灭失）声明 编号：202612220470XTYS012</title>
+      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16817060.html</link>
+      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16817060.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>重庆市规划和自然资源局</description>
     </item>
     <item>
-      <title>一图读懂《四川省〈中华人民共和国反恐怖主义法〉实施办法》</title>
-      <link>https://dnr.sc.gov.cn/scdnr/sctpxw/2026/12/21/f90e6dbdb6a34a3e9475e00383c3ad04.shtml</link>
-      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/sctpxw/2026/12/21/f90e6dbdb6a34a3e9475e00383c3ad04.shtml</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>两江新区不动产权证书/登记证明遗失（灭失）声明 编号：202612220470XTYS011</title>
+      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16817049.html</link>
+      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16817049.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>重庆市规划和自然资源局</description>
+    </item>
+    <item>
+      <title>两江新区不动产权证书/登记证明遗失（灭失）声明 编号：202612220470XTYS010</title>
+      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16817043.html</link>
+      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16817043.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>重庆市规划和自然资源局</description>
+    </item>
+    <item>
+      <title>两江新区不动产权证书/登记证明遗失（灭失）声明 编号：202612220470XTYS009</title>
+      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16817039.html</link>
+      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16817039.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>重庆市规划和自然资源局</description>
+    </item>
+    <item>
+      <title>两江新区不动产权证书/登记证明遗失（灭失）声明 编号：202612220470XTYS008</title>
+      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16817032.html</link>
+      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261222_16817032.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>重庆市规划和自然资源局</description>
+    </item>
+    <item>
+      <title>重庆市江津区规划和自然资源局 关于江津区蔡家镇福德村玉石详查探矿权出让技术报告编制单位的公示</title>
+      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/dzkc/202612/t20261222_16807912.html</link>
+      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/dzkc/202612/t20261222_16807912.html</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>重庆市规划和自然资源局</description>
+    </item>
+    <item>
+      <title>· 四川印发国土空间规划许可办理服务指南全力支持重大项目建设</title>
+      <link>https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/22/2f177c8361c14a32b0d6fe737df36189.shtml</link>
+      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/22/2f177c8361c14a32b0d6fe737df36189.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>四川省自然资源厅</description>
     </item>
     <item>
-      <title>· 省厅开展2026年度全省地勘工程正副高级 国土工程系列职称评审工作</title>
-      <link>https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/21/8f410f3d89604379a9ff37c92f55f1ed.shtml</link>
-      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/21/8f410f3d89604379a9ff37c92f55f1ed.shtml</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>· 省厅组织开展地灾防治工作公务员及时奖励</title>
+      <link>https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/22/57b72bf57350449c9b581078aa1b3010.shtml</link>
+      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/22/57b72bf57350449c9b581078aa1b3010.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>四川省自然资源厅</description>
     </item>
     <item>
-      <title>· 重庆市国土整治中心到四川省国土整治中心调研交流补充耕地管理及耕地开垦费优化调整相关工作</title>
-      <link>https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/21/e046d4f6b4074ec1b66cff3cfb60cfec.shtml</link>
-      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/21/e046d4f6b4074ec1b66cff3cfb60cfec.shtml</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>· 省储备中心派员参加全省自然资源综合能力提升培训班</title>
+      <link>https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/22/f34762aa7bb44653b0fd0fca1c7ee487.shtml</link>
+      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/22/f34762aa7bb44653b0fd0fca1c7ee487.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>四川省自然资源厅</description>
     </item>
     <item>
-      <title>· 四川实践亮相全国国土空间规划年会</title>
-      <link>https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/21/a88d397a110e44df8a31d16ffce7e6d4.shtml</link>
-      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/21/a88d397a110e44df8a31d16ffce7e6d4.shtml</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>· 成都市新津区局创新文商融合用地保障赋能公共文化阵地高质量建设</title>
+      <link>https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/22/9c6ba8556bfd4c189be07de1bad53d11.shtml</link>
+      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/22/9c6ba8556bfd4c189be07de1bad53d11.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>四川省自然资源厅</description>
     </item>
     <item>
-      <title>· 省自然资源资料馆顺利通过网络安全等级保护测评</title>
-      <link>https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/21/a97b2c21772b4bfd83a8eb4f6b2655bb.shtml</link>
-      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scywbb/2026/12/21/a97b2c21772b4bfd83a8eb4f6b2655bb.shtml</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>· 《南充市基础测绘“十五五”规划》正式印发</title>
+      <link>https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/22/3527bb49bf5f4565ad6f7cbd701a4f18.shtml</link>
+      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/22/3527bb49bf5f4565ad6f7cbd701a4f18.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>四川省自然资源厅</description>
     </item>
     <item>
-      <title>· 达州市组织召开2026年度地灾防治工作复盘总结会</title>
-      <link>https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/21/e78d456331fb40f6b65d40841ad18bca.shtml</link>
-      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/21/e78d456331fb40f6b65d40841ad18bca.shtml</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>· 达州市局举办规划助力城市更新与低效用地盘活专题培训会</title>
+      <link>https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/22/d016ae3c6b3747f68007d7e2894f51ae.shtml</link>
+      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/22/d016ae3c6b3747f68007d7e2894f51ae.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>四川省自然资源厅</description>
     </item>
     <item>
-      <title>· 广元市局召开全域土地综合整治工作推进会</title>
-      <link>https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/21/6d57ba3fbe90484ab0b9663a83b3655a.shtml</link>
-      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/21/6d57ba3fbe90484ab0b9663a83b3655a.shtml</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>· 广安市广安区局坚守为民服务初心 持续化解登记难题</title>
+      <link>https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/22/7160c898b6a244e1b1ae040f1fdc6a8a.shtml</link>
+      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/22/7160c898b6a244e1b1ae040f1fdc6a8a.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>四川省自然资源厅</description>
     </item>
     <item>
-      <title>· 眉山市全面完成农房宅基地确权登记工作</title>
-      <link>https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/21/09c77161402c49bcbdd23a7932999f95.shtml</link>
-      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/21/09c77161402c49bcbdd23a7932999f95.shtml</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>· 攀枝花市不动产登记中心企业综合服务专区走进花城货车司机驿站</title>
+      <link>https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/22/3c14859bb71243aa8a3695547aaac681.shtml</link>
+      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/22/3c14859bb71243aa8a3695547aaac681.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>四川省自然资源厅</description>
     </item>
     <item>
-      <title>· 南部县全域排查冬春季地灾隐患 闭环整治织密防治“安全网”</title>
-      <link>https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/21/632d7b65e20d43a6abce5a8376af5953.shtml</link>
-      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scszdt/2026/12/21/632d7b65e20d43a6abce5a8376af5953.shtml</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>关于2026年第十七批土地估价机构备案信息的公示</title>
+      <link>https://dnr.sc.gov.cn/scdnr/tdgj/2026/12/22/9161b328703d44d7a7bcd9e00aca3fc0.shtml</link>
+      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/tdgj/2026/12/22/9161b328703d44d7a7bcd9e00aca3fc0.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>四川省自然资源厅</description>
     </item>
     <item>
-      <title>关于2026年度房地产估价师资格考试四川省成绩合格、拟取得资格证书人员的公示</title>
-      <link>https://dnr.sc.gov.cn/scdnr/scgsgg/2026/12/21/10d9c317a1f84bd893a8fc25b379eb7a.shtml</link>
-      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scgsgg/2026/12/21/10d9c317a1f84bd893a8fc25b379eb7a.shtml</guid>
-      <pubDate>Mon 21 Dec 2026 00:00:00 +0800</pubDate>
+      <title>关于《四川省自然资源投资集团攀西有限责任公司四川省冕宁县张家坪子金矿开采方案》评审结果公示</title>
+      <link>https://dnr.sc.gov.cn/scdnr/kfly/2026/12/22/ee2e287eab194fa6a0a936ff93038c16.shtml</link>
+      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/kfly/2026/12/22/ee2e287eab194fa6a0a936ff93038c16.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>四川省自然资源厅</description>
+    </item>
+    <item>
+      <title>关于城乡规划编制单位乙级资质风险提示的公告（第十七批）</title>
+      <link>https://dnr.sc.gov.cn/scdnr/scgsgg/2026/12/22/2ffc5160e71942e6955136d03f4c461a.shtml</link>
+      <guid isPermaLink="true">https://dnr.sc.gov.cn/scdnr/scgsgg/2026/12/22/2ffc5160e71942e6955136d03f4c461a.shtml</guid>
+      <pubDate>Tue 22 Dec 2026 00:00:00 +0800</pubDate>
       <description>四川省自然资源厅</description>
     </item>
   </channel>
