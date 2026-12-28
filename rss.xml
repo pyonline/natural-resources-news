@@ -6,22 +6,78 @@
     <atom:link href="https://pyonline.github.io/natural-resources-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>自然资源部及各省自然资源主管部门门户网站公开新闻聚合（每日自动更新，已去重）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun 27 Dec 2026 00:00:00 +0800</lastBuildDate>
-    <pubDate>Sun 27 Dec 2026 00:00:00 +0800</pubDate>
+    <lastBuildDate>Mon 28 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <pubDate>Mon 28 Dec 2026 00:00:00 +0800</pubDate>
     <generator>natural-resources-news skill</generator>
     <item>
-      <title>收藏！“一张图”建设典型经验合集</title>
-      <link>https://www.mnr.gov.cn/dt/ywbb/202612/t20261226_2948012.html</link>
-      <guid isPermaLink="true">https://www.mnr.gov.cn/dt/ywbb/202612/t20261226_2948012.html</guid>
-      <pubDate>Sat 26 Dec 2026 00:00:00 +0800</pubDate>
+      <title>“中国梦·劳动美”全国职工宣讲团走进自...</title>
+      <link>https://www.mnr.gov.cn/dt/ywbb/202612/t20261228_2948069.html</link>
+      <guid isPermaLink="true">https://www.mnr.gov.cn/dt/ywbb/202612/t20261228_2948069.html</guid>
+      <pubDate>Mon 28 Dec 2026 00:00:00 +0800</pubDate>
       <description>自然资源部</description>
     </item>
     <item>
-      <title>中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话</title>
-      <link>https://ghzrzyw.beijing.gov.cn/shouyexinxi/zwyw/202612/t20261226_5019675.html</link>
-      <guid isPermaLink="true">https://ghzrzyw.beijing.gov.cn/shouyexinxi/zwyw/202612/t20261226_5019675.html</guid>
-      <pubDate>Sat 26 Dec 2026 00:00:00 +0800</pubDate>
+      <title>阳泉这两部条例2027年1月起正式实施</title>
+      <link>https://zrzyt.shanxi.gov.cn/xw/chnl399/202612/t20261228_10316939.shtml</link>
+      <guid isPermaLink="true">https://zrzyt.shanxi.gov.cn/xw/chnl399/202612/t20261228_10316939.shtml</guid>
+      <pubDate>Mon 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>山西省自然资源厅</description>
+    </item>
+    <item>
+      <title>“十五五”开局之年的内蒙古答卷 存量焕新增...</title>
+      <link>https://zrzy.nmg.gov.cn/xwdt/zzqyw/202612/t20261228_2996007.html</link>
+      <guid isPermaLink="true">https://zrzy.nmg.gov.cn/xwdt/zzqyw/202612/t20261228_2996007.html</guid>
+      <pubDate>Mon 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>内蒙古自治区自然资源厅</description>
+    </item>
+    <item>
+      <title>常州市完成全省首宗工商业用地使用权续期工作</title>
+      <link>http://zrzy.jiangsu.gov.cn/xwzx/xxjl/2026/12/28084035556548.html</link>
+      <guid isPermaLink="true">http://zrzy.jiangsu.gov.cn/xwzx/xxjl/2026/12/28084035556548.html</guid>
+      <pubDate>Mon 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>江苏省自然资源厅</description>
+    </item>
+    <item>
+      <title>洛阳市局举办公文写作专题培训</title>
+      <link>http://dnr.henan.gov.cn/2026/12-28/3463237.html</link>
+      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-28/3463237.html</guid>
+      <pubDate>Mon 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省自然资源厅</description>
+    </item>
+    <item>
+      <title>商水县局扎实推进农村房地一体确权登记工作</title>
+      <link>http://dnr.henan.gov.cn/2026/12-28/3463236.html</link>
+      <guid isPermaLink="true">http://dnr.henan.gov.cn/2026/12-28/3463236.html</guid>
+      <pubDate>Mon 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>河南省自然资源厅</description>
+    </item>
+    <item>
+      <title>南岸区不动产权证书/登记证明作废公告编号：20261228103CSQZF001</title>
+      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261228_16841849.html</link>
+      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261228_16841849.html</guid>
+      <pubDate>Mon 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>重庆市规划和自然资源局</description>
+    </item>
+    <item>
+      <title>巴南区不动产权证书/登记证明作废公告 20261228110LZWZF001号</title>
+      <link>https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261228_16841799.html</link>
+      <guid isPermaLink="true">https://ghzrzyj.cq.gov.cn/zwgk_186/fdzdgknr/gggs/bdcdjgg/202612/t20261228_16841799.html</guid>
+      <pubDate>Mon 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>重庆市规划和自然资源局</description>
+    </item>
+    <item>
+      <title>新华述评丨引领创新 为世界经济开辟更广阔发展空间——深入学习领会习近平主...</title>
+      <link>https://ghzrzyw.beijing.gov.cn/shouyexinxi/zwyw/202612/t20261227_5021407.html</link>
+      <guid isPermaLink="true">https://ghzrzyw.beijing.gov.cn/shouyexinxi/zwyw/202612/t20261227_5021407.html</guid>
+      <pubDate>Sun 27 Dec 2026 00:00:00 +0800</pubDate>
       <description>北京市规划和自然资源委员会</description>
+    </item>
+    <item>
+      <title>无锡市“摸、划、优、管”一体化推进存量产业…</title>
+      <link>http://zrzy.jiangsu.gov.cn/xwzx/xxjl/2026/12/25090021042292.html</link>
+      <guid isPermaLink="true">http://zrzy.jiangsu.gov.cn/xwzx/xxjl/2026/12/25090021042292.html</guid>
+      <pubDate>Fri 25 Dec 2026 00:00:00 +0800</pubDate>
+      <description>江苏省自然资源厅</description>
     </item>
   </channel>
 </rss>
